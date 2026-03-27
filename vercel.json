@@ -1,0 +1,16 @@
+{
+    "version": 2,
+    "buildCommand": "",
+    "framework": null,
+    "installCommand": "npm install",
+    "routes": [
+        {
+            "src": "/meta-community",
+            "dest": "/index.html"
+        },
+        {
+            "src": "/required",
+            "dest": "/required.html"
+        }
+    ]
+}

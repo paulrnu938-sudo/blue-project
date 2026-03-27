@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Background -->
+  <rect x="4" y="4" width="56" height="56" rx="4" fill="#f9f9f9"/>
+  
+  <!-- Checkbox square -->
+  <rect x="8" y="22" width="20" height="20" rx="2" fill="#fff" stroke="#c4c4c4" stroke-width="2"/>
+  
+  <!-- reCAPTCHA logo circle -->
+  <circle cx="48" cy="20" r="12" fill="#4285f4"/>
+  
+  <!-- Arrows in circle -->
+  <path d="M43 20 L48 15 L48 18 L53 18 L53 22 L48 22 L48 25 Z" fill="white"/>
+  <path d="M53 20 L48 25 L48 22 L43 22 L43 18 L48 18 L48 15 Z" fill="white" transform="rotate(180,48,20)"/>
+  
+  <!-- Text placeholder -->
+  <text x="48" y="40" text-anchor="middle" font-size="6" fill="#555">reCAPTCHA</text>
+  <text x="48" y="48" text-anchor="middle" font-size="4" fill="#777">Privacy-Terms</text>
+</svg>
